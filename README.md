@@ -115,6 +115,6 @@ Markers: `heavy` needs PowerPoint (opt in with `DECKKIT_HEAVY=1`), `soffice` nee
 
 ## License
 
-There is no LICENSE file in this repository; the license is not stated.
+MIT License, see [LICENSE](LICENSE). It does not cover the vendored schemas below.
 
 The vendored XSDs in `deckkit/schemas/` are copyright Ecma International, distributed by Ecma at no charge as part of the ECMA-376 standard (5th edition, December 2016, Transitional schemas); see the Ecma page linked in [`deckkit/schemas/README.md`](deckkit/schemas/README.md) for its copyright and patent policy.

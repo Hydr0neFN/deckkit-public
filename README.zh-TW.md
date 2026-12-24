@@ -115,6 +115,6 @@ marker：`heavy` 需要 PowerPoint（設 `DECKKIT_HEAVY=1` 才跑），`soffice`
 
 ## 授權
 
-這個 repo 沒有 LICENSE 檔，授權狀態沒有寫明。
+授權 MIT，見 [LICENSE](LICENSE)，但不包含下面附帶的 XSD。
 
 `deckkit/schemas/` 裡附帶的 XSD 版權屬 Ecma International，是 Ecma 隨 ECMA-376 標準免費散布的檔案（第 5 版，2016 年 12 月，Transitional schemas）；版權與專利政策請看 [`deckkit/schemas/README.md`](deckkit/schemas/README.md) 連到的 Ecma 頁面。
