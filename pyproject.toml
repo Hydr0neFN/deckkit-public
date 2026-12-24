@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deckkit"
+dynamic = ["version"]
+description = "PowerPoint helper for Claude-assisted deck work: extract, apply, lint, render, animate, push, diff"
+requires-python = ">=3.10"
+dependencies = [
+    "python-pptx>=1.0",
+    "lxml",
+    "pymupdf",
+    "pyyaml",
+    "pillow",
+    "fonttools",
+]
+
+[project.scripts]
+deck = "deckkit.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "deckkit.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["deckkit*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+deckkit = ["scripts/*", "schemas/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "heavy: needs Microsoft PowerPoint; opt-in via DECKKIT_HEAVY=1",
+    "soffice: needs LibreOffice soffice",
+]

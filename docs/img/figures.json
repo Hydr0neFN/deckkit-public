@@ -1,0 +1,27 @@
+{
+  "lint_first_run": {
+    "source": "Project trial notes for the first run on two real decks, 2026-10-21; fixes in commit c02b90b. The decks are not in the repo.",
+    "rows": [
+      [
+        "Slides flagged for a look (deck A, 15 slides)",
+        15,
+        2
+      ],
+      [
+        "All lint findings (deck A)",
+        68,
+        39
+      ],
+      [
+        "no-title findings (deck B)",
+        29,
+        2
+      ],
+      [
+        "overflow-pdf findings (deck B)",
+        16,
+        0
+      ]
+    ]
+  }
+}

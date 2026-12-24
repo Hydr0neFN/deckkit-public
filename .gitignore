@@ -1,0 +1,7 @@
+.handoffs/
+.venv/
+__pycache__/
+*.pyc
+out/
+deckkit.egg-info/
+.claude/
